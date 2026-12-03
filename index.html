@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Leona Wrapped — Fayez & Leona 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="backdrop"></div>
+
+<main class="card" id="card">
+  <div class="bars" id="bars"></div>
+  <div class="top">
+    <div class="brand"><i></i><span>2026 Wrapped</span></div>
+    <span class="hint" id="hint">Tap to freeze</span>
+  </div>
+  <div id="slides"></div>
+  <button class="nav prev" id="navPrev" aria-label="Previous slide"><svg viewBox="0 0 10 16"><path d="M8 2L2 8l6 6"/></svg></button>
+  <button class="nav next" id="navNext" aria-label="Next slide"><svg viewBox="0 0 10 16"><path d="M2 2l6 6-6 6"/></svg></button>
+  <div class="frozen" aria-live="polite"><svg viewBox="0 0 10 10"><path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/></svg><span id="frozenTxt">Frozen · tap to play</span></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
